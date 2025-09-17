@@ -1,0 +1,7 @@
+cat <<EOL > .gitignore
+.terraform/
+*.tfstate
+*.tfstate.backup
+.terraform.tfstate.lock.info
+EOL
+
